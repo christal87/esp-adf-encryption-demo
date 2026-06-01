@@ -1,6 +1,6 @@
 # esp-adf-encryption-demo
 
-Testing audio recording (in various formats) into encrypted files. This project was made a year ago and is built on top of the ESP-ADF Audio Element API layer using hardware accelerated MbedTLS and an I2S micropohone as the input source.  
+Testing audio recording (in various formats) into encrypted files. This is one of my older projects  and is built on top of the ESP-ADF Audio Element API layer using hardware accelerated MbedTLS and an I2S microphone as the input source.  
 - ADF version used: "latest" (commit head: 501921b752d5cdc656434539a2f6611ab1251b72, refs/heads/master)  
 - IDF version used: v5.1 (commit head: 5c57dfe9490f85ff5c4e02febc598c1bb5ec7632, refs/heads/release/v5.1)  
 
