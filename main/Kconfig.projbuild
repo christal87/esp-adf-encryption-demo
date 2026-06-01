@@ -1,0 +1,20 @@
+menu "Example configuration"
+choice AUDIO_TYPE
+    prompt "Audio encoder file type"
+    default CHOICE_AMR_NB
+    help
+        Select a file type to save recording
+config CHOICE_AMR_NB
+    bool "amrnb"
+config CHOICE_AMR_WB
+    bool "amrwb"
+config CHOICE_OPUS_DEFAULT
+    bool "opusdefault"
+config CHOICE_AAC_DEFAULT
+    bool "aacdefault"
+config CHOICE_ADPCM_DEFAULT
+    bool "adpcmdefault"
+config CHOICE_WAV_DEFAULT
+    bool "wavdefault"
+endchoice
+endmenu

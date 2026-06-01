@@ -1,0 +1,15 @@
+menu "My Audio Board"
+
+choice CONFIG_AUDIO_BOARD_CUSTOM
+    prompt "ESP32-WROVER-KIT (1.8V)"
+    default CONFIG_AUDIO_BOARD_CUSTOM
+    help
+        Select an audio board to use with the ESP-ADF
+
+config CONFIG_AUDIO_BOARD_CUSTOM
+    bool "ESP32-WROVER-KIT (1.8V)"
+
+endchoice
+
+endmenu
+
